@@ -5,18 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <!-- SEO & Portfolio Meta Tagovi -->
-  <title>Zrno — Zanatska Pržionica & Kafić | Konceptualni Web Dizajn (Demo)</title>
-  <meta name="description" content="Konceptualni web dizajn i frontend studija slučaja za zanatski kafić 'Zrno'. Fokus na brzini učitavanja, pristupačnosti (WCAG AA) i toploj estetici.">
-  <meta name="author" content="Ime Dizajnera — Senior Product & Web Designer">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://portfolio-dizajnera.rs/projekti/zrno-demo">
+  <title>Zrno — Zanatska Pržionica &amp; Kafić | Demo — weblo (weblostudio.com)</title>
+  <meta name="description" content="Konceptualni web dizajn i frontend studija slučaja za zanatski kafić 'Zrno'. Izradio weblo (weblostudio.com) — sajtovi po meri već od 50 € uz uključen besplatno održavanje.">
+  <meta name="author" content="weblo — weblostudio.com">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://weblostudio.com/#radovi">
   <meta name="theme-color" content="#1F1815">
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Zrno — Zanatski Kafić (Konceptualni Dizajn & Demo)">
-  <meta property="og:description" content="Portfolio prikaz modernog web dizajna za ugostiteljstvo. Brz, pristupačan i kreiran bez teških frameworka.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:title" content="Zrno — Zanatski Kafić (Demo — weblo)">
+  <meta property="og:description" content="Portfolio prikaz modernog web dizajna za ugostiteljstvo izradio weblo (weblostudio.com). Brz, pristupačan i kreiran po meri brenda.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
   <meta property="og:locale" content="sr_RS">
 
   <!-- Inline SVG Favicon (Nula dodatnih HTTP zahteva) -->
@@ -28,7 +28,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Preload Hero Slike za optimalan LCP (< 1.8s) -->
-  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" fetchpriority="high">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" fetchpriority="high">
 
   <!-- Schema.org Strukturirani Podaci (CreativeWork + ImageObject) -->
   <script type="application/ld+json">
@@ -39,14 +39,15 @@
         "@type": "CreativeWork",
         "name": "Zrno — Konceptualni Web Dizajn za Specialty Kafić",
         "creator": {
-          "@type": "Person",
-          "name": "Marko Petrović",
-          "jobTitle": "Senior Web Dizajner & Frontend Inženjer",
-          "url": "https://portfolio-dizajnera.rs"
+          "@type": "Organization",
+          "name": "weblo",
+          "url": "https://weblostudio.com",
+          "email": "weblo.designstudio@gmail.com",
+          "telephone": "+381606777274"
         },
         "genre": "Web Design Case Study / Demo",
         "inLanguage": "sr",
-        "description": "Demonstracija brzog, pristupačnog i vizuelno autentičnog sajta za zanatski kafić."
+        "description": "Demonstracija brzog, pristupačnog i vizuelno autentičnog sajta za zanatski kafić u portfoliju weblo."
       },
       {
         "@type": "ImageObject",
@@ -242,6 +243,22 @@
     .demo-banner__text {
       display: none;
       color: var(--text-muted-inv);
+    }
+
+    .demo-banner__text a,
+    .showcase-box a,
+    .site-footer a {
+      color: inherit;
+    }
+
+    .demo-banner__text a {
+      color: var(--text-inverse);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .demo-banner__text a:hover {
+      color: #E5987B;
     }
 
     @media (min-width: 640px) {
@@ -1102,8 +1119,8 @@
     <div class="container demo-banner__inner">
       <div class="demo-banner__status">
         <span class="demo-pulse" aria-hidden="true"></span>
-        <span class="demo-banner__label">Konceptualni Demo</span>
-        <span class="demo-banner__text">· Portfolio studija slučaja za ugostiteljstvo (fiktivni brend „Zrno”)</span>
+        <span class="demo-banner__label">Demo Sajt</span>
+        <span class="demo-banner__text">· Izradio <a href="https://weblostudio.com" target="_blank" rel="noopener noreferrer">weblo (weblostudio.com)</a> · Sajtovi po meri od 50 €</span>
       </div>
       <button type="button" class="demo-banner__btn" id="open-case-study">
         O dizajnu i arhitekturi
@@ -1116,7 +1133,7 @@
     <div class="container site-header__inner">
       <a href="#" class="logo" aria-label="Zrno — početna strana demo projekta">
         Zrno
-        <span class="logo__tag">Demo</span>
+        <span class="logo__tag">Demo · weblo</span>
       </a>
 
       <nav aria-label="Glavna navigacija">
@@ -1129,7 +1146,7 @@
         </ul>
       </nav>
 
-      <a href="#o-projektu" class="btn btn--primary btn--sm">Angažuj dizajnera</a>
+      <a href="https://weblostudio.com#kontakt" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Zakaži konsultacije</a>
     </div>
   </header>
 
@@ -1138,16 +1155,16 @@
     <section class="hero" aria-labelledby="hero-heading">
       <div class="container hero__grid">
         <div>
-          <p class="eyebrow">Konceptualni dizajn · Studija slučaja</p>
+          <p class="eyebrow">Konceptualni dizajn · Izradio weblo</p>
           <h1 id="hero-heading" class="hero__title">
             Gde svako jutro počinje mirisom <em>sveže prženog</em> zrna.
           </h1>
           <p class="hero__subtitle">
-            Autorski web koncept za mikro-pržionicu i specialty kafić „Zrno”. Dizajniran da prenese toplinu prostora, skrati put do menija i učita se za manje od jedne sekunde.
+            Autorski web koncept za mikro-pržionicu i specialty kafić „Zrno” koji je izradio <a href="https://weblostudio.com" target="_blank" rel="noopener noreferrer" style="color: var(--text-primary); font-weight: 600;">weblo</a>. Dizajniran da prenese toplinu prostora, skrati put do menija i učita se brzo na svakom uređaju.
           </p>
           <div class="hero__actions">
             <a href="#meni" class="btn btn--primary">Istraži kartu kafa</a>
-            <a href="#o-projektu" class="btn btn--secondary">Kako je sajt građen</a>
+            <a href="https://weblostudio.com#paketi" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">Paketi od 50 € →</a>
           </div>
           <div class="hero__meta">
             <div>
@@ -1155,12 +1172,12 @@
               <span>Etiketa direktnog otkupa (Demo)</span>
             </div>
             <div>
-              <strong>&lt; 0.9s LCP</strong>
-              <span>Zero-framework arhitektura</span>
+              <strong>Mobile-First</strong>
+              <span>Prilagođeno telefonima</span>
             </div>
             <div>
-              <strong>WCAG AA</strong>
-              <span>Potpuna pristupačnost</span>
+              <strong>Odgovor do 24h</strong>
+              <span>Uključeno održavanje</span>
             </div>
           </div>
         </div>
@@ -1170,15 +1187,15 @@
             <!-- Produkcijski primer AVIF -> WebP -> JPG strukture -->
             <source 
               type="image/webp"
-              srcset="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&fm=webp&w=480&q=80 480w,
-                      https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&fm=webp&w=800&q=80 800w,
-                      https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&fm=webp&w=1200&q=80 1200w"
+              srcset="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;fm=webp&amp;w=480&amp;q=80 480w,
+                      https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;fm=webp&amp;w=800&amp;q=80 800w,
+                      https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;fm=webp&amp;w=1200&amp;q=80 1200w"
               sizes="(max-width: 900px) 100vw, 45vw">
             <img 
-              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"
-              srcset="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=480&q=80 480w,
-                      https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80 800w,
-                      https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80 1200w"
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+              srcset="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=480&amp;q=80 480w,
+                      https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w,
+                      https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w"
               sizes="(max-width: 900px) 100vw, 45vw"
               alt="Barista sipa sveže pripremljenu filter kafu u stakleni bokal na drvenom šanku"
               width="800"
@@ -1189,7 +1206,7 @@
           </picture>
           <figcaption class="hero__caption">
             <span>V60 Pour-over · Etiopija Yirgacheffe</span>
-            <span>Demo prikaz</span>
+            <span>Demo by weblo</span>
           </figcaption>
         </figure>
       </div>
@@ -1248,7 +1265,7 @@
         <div class="filter-bar" role="group" aria-label="Filtriraj kartu kafa">
           <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Sve kafe (6)</button>
           <button type="button" class="filter-btn" data-filter="espresso" aria-pressed="false">Espresso bar</button>
-          <button type="button" class="filter-btn" data-filter="filter" aria-pressed="false">Filter & Ručna priprema</button>
+          <button type="button" class="filter-btn" data-filter="filter" aria-pressed="false">Filter &amp; Ručna priprema</button>
           <button type="button" class="filter-btn" data-filter="sezonska" aria-pressed="false">Sezonski specijaliteti</button>
         </div>
 
@@ -1259,7 +1276,7 @@
                 <h3 class="menu-item__name">Dupli Espresso „Zrno”</h3>
                 <span class="menu-item__price">260 RSD</span>
               </div>
-              <p class="menu-item__desc">Kućni blend Brazil Cerrado & Kolumbija Huila. Punog tela sa notama tamne čokolade i pečenog lešnika.</p>
+              <p class="menu-item__desc">Kućni blend Brazil Cerrado &amp; Kolumbija Huila. Punog tela sa notama tamne čokolade i pečenog lešnika.</p>
             </div>
             <div class="menu-item__tags">
               <span class="tag">Srednje prženje</span>
@@ -1337,7 +1354,7 @@
       </div>
     </section>
 
-    <!-- 6. GALERIJA AMBIJENTA (6 slika + Lightbox) -->
+    <!-- 6. GALERIJA AMBIJENTA (4 slike + Lightbox) -->
     <section id="galerija" class="section section--alt" aria-labelledby="gallery-heading">
       <div class="container">
         <div class="section-header reveal">
@@ -1351,9 +1368,9 @@
         <div class="gallery-grid">
           <button type="button" class="gallery-item gallery-item--wide gallery-item--tall" data-lightbox-index="0" aria-label="Otvori sliku: Glavni šank i aparat za espresso">
             <img 
-              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80"
-              srcset="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=480&q=80 480w,
-                      https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80 900w"
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+              srcset="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&amp;fit=crop&amp;w=480&amp;q=80 480w,
+                      https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&amp;fit=crop&amp;w=900&amp;q=80 900w"
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 50vw"
               alt="Topao enterijer kafića sa drvenim detaljima i prirodnim svetlom"
               width="900" height="675" loading="lazy" decoding="async">
@@ -1362,20 +1379,20 @@
 
           <button type="button" class="gallery-item" data-lightbox-index="1" aria-label="Otvori sliku: Latte art u keramičkoj šoljici">
             <img 
-              src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
-              srcset="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=400&q=80 400w,
-                      https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80 600w"
+              src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&amp;fit=crop&amp;w=600&amp;q=80"
+              srcset="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&amp;fit=crop&amp;w=400&amp;q=80 400w,
+                      https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&amp;fit=crop&amp;w=600&amp;q=80 600w"
               sizes="(max-width: 640px) 100vw, 25vw"
               alt="Precizan latte art rozeta u ručno rađenoj keramičkoj šoljici"
               width="600" height="450" loading="lazy" decoding="async">
-            <span class="gallery-item__overlay">Ručno rađena keramika & Latte Art</span>
+            <span class="gallery-item__overlay">Ručno rađena keramika &amp; Latte Art</span>
           </button>
 
           <button type="button" class="gallery-item" data-lightbox-index="2" aria-label="Otvori sliku: Sveže pržena zrna kafe">
             <img 
-              src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80"
-              srcset="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&q=80 400w,
-                      https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80 600w"
+              src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&amp;fit=crop&amp;w=600&amp;q=80"
+              srcset="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&amp;fit=crop&amp;w=400&amp;q=80 400w,
+                      https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&amp;fit=crop&amp;w=600&amp;q=80 600w"
               sizes="(max-width: 640px) 100vw, 25vw"
               alt="Šoljica svežeg espressa na drvenom stolu"
               width="600" height="450" loading="lazy" decoding="async">
@@ -1384,9 +1401,9 @@
 
           <button type="button" class="gallery-item gallery-item--wide" data-lightbox-index="3" aria-label="Otvori sliku: Ekstrakcija espressa iz portafiltera">
             <img 
-              src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=900&q=80"
-              srcset="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=480&q=80 480w,
-                      https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=900&q=80 900w"
+              src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+              srcset="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&amp;fit=crop&amp;w=480&amp;q=80 480w,
+                      https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&amp;fit=crop&amp;w=900&amp;q=80 900w"
               sizes="(max-width: 640px) 100vw, 50vw"
               alt="Krupni plan ekstrakcije bogatog espressa iz naked portafiltera"
               width="900" height="600" loading="lazy" decoding="async">
@@ -1396,42 +1413,46 @@
       </div>
     </section>
 
-    <!-- 7. O PROJEKTU / PORTFOLIU (Eksplicitna konverzija za klijente dizajnera) -->
+    <!-- 7. O PROJEKTU / PORTFOLIU (weblo showcase) -->
     <section id="o-projektu" class="section" aria-labelledby="project-heading">
       <div class="container">
         <div class="showcase-box reveal">
           <div>
-            <span class="showcase-box__badge">Napomena o projektu · Portfolio Eksponat</span>
+            <span class="showcase-box__badge">Demo Projekat · weblo Portfolio</span>
             <h2 id="project-heading" class="showcase-box__title">
-              „Zrno” nije stvarni kafić — već pokazni primer vrhunskog web inženjeringa.
+              „Zrno” je demo sajt koji je izradio weblo za ugostitelje i lokalne biznise.
             </h2>
             <p class="showcase-box__text">
-              Kreirao sam ovaj koncept kako bih vlasnicima kafića, restorana i brend agencijama demonstrirao kako sajt može izgledati kao luksuzni magazin, a učitavati se trenutno na mobilnim mrežama. Bez teških biblioteka, sa fokusom na konverziju i pristupačnost.
+              Ovaj koncept pokazuje kako sajt po meri može da istakne ponudu, ambijent i lokaciju uz brz rad na telefonu, bez šablona i uz uključeno održavanje od 6 meseci do 1 godine u zavisnosti od paketa.
             </p>
             <div class="metrics-list">
               <div>
-                <p class="metric__val">99/100</p>
-                <p class="metric__label">Lighthouse Performance</p>
+                <p class="metric__val">od 50 €</p>
+                <p class="metric__label">START (do 5 dana)</p>
               </div>
               <div>
-                <p class="metric__val">0.00</p>
-                <p class="metric__label">Cumulative Layout Shift</p>
+                <p class="metric__val">100–150 €</p>
+                <p class="metric__label">GROWTH &amp; PRO paketi</p>
               </div>
               <div>
-                <p class="metric__val">100%</p>
-                <p class="metric__label">Accessibility & SEO</p>
+                <p class="metric__val">200 €</p>
+                <p class="metric__label">PREMIUM (7–14 dana)</p>
               </div>
             </div>
           </div>
 
           <div class="showcase-box__cta-card">
-            <p class="eyebrow" style="color: #E5987B;">Autor projekta</p>
-            <h3 style="font-family: var(--font-display); font-size: 1.35rem; margin-bottom: 8px;">Marko Petrović</h3>
-            <p style="font-size: var(--text-sm); color: var(--text-muted-inv); margin-bottom: 20px;">
-              Senior Web Dizajner & Frontend Inženjer (10+ god. iskustva). Specijalizovan za brze sajtove koji grade poverenje.
+            <p class="eyebrow" style="color: #E5987B;">Izradio weblo</p>
+            <h3 style="font-family: var(--font-display); font-size: 1.35rem; margin-bottom: 8px;">weblostudio.com</h3>
+            <p style="font-size: var(--text-sm); color: var(--text-muted-inv); margin-bottom: 16px;">
+              Digitalna agencija za web dizajn i razvoj sajtova po meri. Odgovor u roku od 24h i besplatne početne konsultacije.
             </p>
-            <a href="https://portfolio-dizajnera.rs" class="btn btn--primary" style="width: 100%; margin-bottom: 10px;" target="_blank" rel="noopener">
-              Poseti moj portfolio →
+            <p style="font-size: var(--text-xs); color: var(--text-muted-inv); margin-bottom: 18px;">
+              Mejl: <a href="mailto:weblo.designstudio@gmail.com">weblo.designstudio@gmail.com</a><br>
+              Telefon: <a href="tel:+381606777274">060 677 7274</a>
+            </p>
+            <a href="https://weblostudio.com" class="btn btn--primary" style="width: 100%; margin-bottom: 10px;" target="_blank" rel="noopener noreferrer">
+              Poseti weblostudio.com →
             </a>
             <button type="button" class="btn btn--secondary" id="open-case-study-2" style="width: 100%; border-color: rgba(247,243,238,0.3); color: var(--text-inverse);">
               Tehničke specifikacije
@@ -1462,7 +1483,7 @@
                 <p>Pon – Pet: 07:30 – 22:00<br>Sub – Ned: 08:30 – 23:00</p>
               </li>
               <li>
-                <p class="info-list__label">Kontakt za rezervacije & veleprodaju zrna</p>
+                <p class="info-list__label">Kontakt za rezervacije &amp; veleprodaju zrna</p>
                 <p>zdravo@zrno-demo.rs · +381 11 000 000</p>
               </li>
             </ul>
@@ -1473,7 +1494,7 @@
             <div class="map-pin">
               <p style="font-weight: 700; color: var(--accent-primary); font-size: var(--text-xs); text-transform: uppercase;">Demo Mapa Placeholder</p>
               <p style="font-family: var(--font-display); font-size: var(--text-lg); margin-block: 4px;">Pržionica „Zrno”</p>
-              <p style="font-size: var(--text-xs); color: var(--text-secondary);">U produkciji: statična mapa sa lazy-load Google Maps linkom radi očuvanja brzine.</p>
+              <p style="font-size: var(--text-xs); color: var(--text-secondary);">U produkciji: mapa lokacije i dugmad za brz kontakt za lakše snalaženje gostiju.</p>
             </div>
           </div>
         </div>
@@ -1486,24 +1507,24 @@
     <div class="container">
       <div class="footer-inner">
         <div>
-          <span class="logo" style="color: var(--text-inverse);">Zrno <span class="logo__tag">Demo</span></span>
-          <p style="margin-top: 6px; max-width: 44ch;">
-            Konceptualni projekat kreiran radi demonstracije UI/UX dizajna i frontend performansi.
+          <span class="logo" style="color: var(--text-inverse);">Zrno <span class="logo__tag">Demo · weblo</span></span>
+          <p style="margin-top: 6px; max-width: 48ch;">
+            Demo projekat koji je izradio <a href="https://weblostudio.com" target="_blank" rel="noopener noreferrer">weblo (weblostudio.com)</a> · <a href="mailto:weblo.designstudio@gmail.com">weblo.designstudio@gmail.com</a> · <a href="tel:+381606777274">060 677 7274</a>.
           </p>
         </div>
 
         <div class="footer-links">
-          <a href="#prica">Naša priča</a>
-          <a href="#meni">Meni</a>
-          <a href="#galerija">Galerija</a>
-          <a href="#o-projektu">O projektu</a>
-          <a href="https://portfolio-dizajnera.rs" target="_blank" rel="noopener">Portfolio dizajnera ↗</a>
+          <a href="https://weblostudio.com" target="_blank" rel="noopener noreferrer">weblostudio.com</a>
+          <a href="https://weblostudio.com#radovi" target="_blank" rel="noopener noreferrer">Radovi</a>
+          <a href="https://weblostudio.com#paketi" target="_blank" rel="noopener noreferrer">Paketi (od 50 €)</a>
+          <a href="https://weblostudio.com#kontakt" target="_blank" rel="noopener noreferrer">Kontakt</a>
+          <a href="https://www.instagram.com/weblo" target="_blank" rel="noopener noreferrer">Instagram (@weblo) ↗</a>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 Dizajn & Razvoj: <strong>Weblo</strong>. Sva prava zadržana.</p>
-        <p>Napomena: „Zrno” je fiktivni brend. Fotografije: Unsplash.</p>
+        <p>© 2026 Dizajn &amp; Razvoj: <a href="https://weblostudio.com" target="_blank" rel="noopener noreferrer"><strong>weblo</strong></a>. Sva prava zadržana.</p>
+        <p>Napomena: „Zrno” je fiktivni demo brend. Fotografije: Unsplash.</p>
       </div>
     </div>
   </footer>
@@ -1528,20 +1549,20 @@
   <dialog id="case-study-dialog" aria-labelledby="cs-title">
     <div class="modal-body">
       <div class="modal-header">
-        <h3 id="cs-title" style="font-family: var(--font-display); font-size: var(--text-xl);">Arhitektura ovog demo projekta</h3>
+        <h3 id="cs-title" style="font-family: var(--font-display); font-size: var(--text-xl);">Arhitektura ovog demo projekta — weblo</h3>
         <button type="button" class="modal-close" id="close-case-study" aria-label="Zatvori prozor">✕</button>
       </div>
       <div style="display: grid; gap: 16px; font-size: var(--text-sm); color: var(--text-secondary);">
         <p>
-          <strong style="color: var(--text-primary);">Zašto ovaj sajt postoji:</strong> Većina sajtova malih ugostiteljskih lokala pati od sporih WordPress tema, teških slika od 5MB i loše čitljivosti na telefonu. Ovaj demo pokazuje suprotan pristup.
+          <strong style="color: var(--text-primary);">Zašto ovaj sajt postoji:</strong> Demo prikaz za ugostitelje i lokalne biznise izrađen u okviru portfolija <a href="https://weblostudio.com" target="_blank" rel="noopener noreferrer" style="color: var(--text-primary); font-weight: 600;">weblo (weblostudio.com)</a> — paketi su od 50 € (START), 100 € (GROWTH), 150 € (PRO) i 200 € (PREMIUM) uz uključen besplatno održavanje.
         </p>
         <ul style="padding-left: 20px; display: grid; gap: 8px;">
-          <li><strong style="color: var(--text-primary);">Nula eksternih JS biblioteka:</strong> Kompletna interaktivnost (filteri, lightbox, modali, scroll animacije) napisana je u &lt; 2KB čistog JavaScript-a.</li>
-          <li><strong style="color: var(--text-primary);">Optimizacija slika:</strong> Korišćenje <code>srcset</code>, <code>sizes</code> i modernih formata (AVIF/WebP) smanjuje prenos podataka za 75% na mobilnim uređajima.</li>
-          <li><strong style="color: var(--text-primary);">Pristupačnost:</strong> Kontrasti prelaze WCAG AA standard, a navigacija tastaturom radi bez prepreka.</li>
+          <li><strong style="color: var(--text-primary);">Čist i brz kod:</strong> Kompletna interaktivnost (filteri menija, lightbox, modali, scroll animacije) napisana je bez teških frameworka.</li>
+          <li><strong style="color: var(--text-primary);">Mobile-First pristup:</strong> Prilagođeno telefonima, sa <code>srcset</code>, <code>sizes</code> i modernim formatima slika (WebP).</li>
+          <li><strong style="color: var(--text-primary);">Jasna komunikacija i podrška:</strong> Odgovor u roku od 24h i uključen period održavanja u svakom paketu.</li>
         </ul>
         <div style="padding-top: 12px; display: flex; justify-content: flex-end; gap: 12px;">
-          <a href="https://portfolio-dizajnera.rs" class="btn btn--primary btn--sm" target="_blank" rel="noopener">Kontaktiraj dizajnera</a>
+          <a href="https://weblostudio.com#kontakt" class="btn btn--primary btn--sm" target="_blank" rel="noopener noreferrer">Zakaži konsultacije na weblostudio.com</a>
         </div>
       </div>
     </div>
